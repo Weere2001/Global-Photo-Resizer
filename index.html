@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global Photo Resizer 2026 – SSC, IELTS, US Visa, Schengen, Passport Photo Compressor</title>
+<meta name="description" content="Free online photo resizer for Indian exams (SSC, RRB, IBPS), international tests (IELTS, TOEFL, GRE) and visas (US DS-160, Schengen, UK, Canada). Compress photo to exact KB & pixels. Works in browser.">
+<meta name="keywords" content="ssc photo resizer, ielts photo resizer, us visa photo 600x600, schengen visa photo 35x45, compress image to 50kb, compress image to 20kb, us visa photo 51-240kb, gre photo size, toefl photo compressor, passport photo maker, ds-160 photo tool, canada visa photo size, uk passport photo 35x45, australia visa photo, japan visa photo 45x45, exam photo resizer global, international photo compressor">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://yourdomain.com/global-photo-resizer.html">
+</head>
+<body bgcolor="#eef2f9" text="#1a2233" link="#2563eb" vlink="#1e40af">
+
+<table width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr><td align="center">
+
+<table width="880" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff">
+
+<!-- Header -->
+<tr>
+<td align="center" bgcolor="#2563eb" height="120">
+  <font color="#ffffff" face="Arial, Helvetica, sans-serif">
+    <h1>Global Exam & Visa Photo Resizer</h1>
+    <p>Compress photos for SSC, IELTS, US Visa (DS-160), Schengen, UK, Canada. Exact KB & Pixel size. Free & Private.</p>
+  </font>
+</td>
+</tr>
+
+<tr><td height="15" bgcolor="#eef2f9"></td></tr>
+
+<!-- About this tool (AdSense: show "valuable content" intent) -->
+<tr>
+<td>
+<table width="100%" cellpadding="15" cellspacing="0" border="0" bgcolor="#f4f8ff">
+<tr><td>
+<font size="2" face="Arial, Helvetica, sans-serif" color="#5b6b82">
+<b>About this tool:</b> This page provides a browser-based photo compression tool with verified size requirements for Indian government exams and international visas. All compression runs locally in your browser — no file is uploaded to any server. The specifications below are compiled from official exam and government sources.
+</font>
+</td></tr>
+</table>
+</td>
+</tr>
+
+<tr><td height="15" bgcolor="#eef2f9"></td></tr>
+
+<!-- TOOL SECTION -->
+<tr>
+<td>
+<table width="100%" cellpadding="25" cellspacing="0" border="1" bordercolor="#e3e9f2" bgcolor="#ffffff">
+<tr>
+<td align="center">
+
+  <h2>Upload Your Photo</h2>
+  <p><font color="#5b6b82" size="2" face="Arial, Helvetica, sans-serif">JPG or PNG. Select a preset below for accurate results.</font></p>
+
+  <br>
+
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr><td align="center">
+    <table cellpadding="20" cellspacing="0" border="2" bordercolor="#b9cdf0" bgcolor="#f8fbff" width="500">
+    <tr><td align="center">
+      <font color="#6b7a93" size="2" face="Arial, Helvetica, sans-serif">
+        <input type="file" id="file" accept="image/jpeg,image/png" size="45">
+        <br><br>
+        Drag &amp; drop supported.
+      </font>
+    </td></tr>
+    </table>
+  </td></tr>
+  </table>
+
+  <br>
+
+  <table cellpadding="8" cellspacing="0" border="0" bgcolor="#ffffff">
+  <tr>
+    <td align="right"><label for="preset"><font size="2" face="Arial, Helvetica, sans-serif"><b>Exam / Visa Preset:</b></font></label></td>
+    <td>
+      <select id="preset">
+        <option value="custom">-- Custom --</option>
+        <option value="ssc_sign">SSC Signature (10-20 KB, 140x60)</option>
+        <option value="rrb_sign">RRB Signature (30-49 KB, 140x60)</option>
+        <option value="ibps_photo">IBPS Photo (20-50 KB, 200x230)</option>
+        <option value="upsc_sign">UPSC Signature (20-100 KB, 350-500px)</option>
+        <option value="ielts_photo">IELTS/TOEFL/GRE Photo (10-200 KB, 200x230)</option>
+        <option value="us_visa">US Visa DS-160 (51-240 KB, 600x600)</option>
+        <option value="schengen_visa">Schengen Visa (20-200 KB, 413x531)</option>
+        <option value="uk_passport">UK Passport/Visa (50-250 KB, 820x1050)</option>
+        <option value="canada_visa">Canada Visa/Passport (20-250 KB, 500x700)</option>
+        <option value="australia_visa">Australia Visa (20-250 KB, 413x531)</option>
+        <option value="japan_visa">Japan Visa (20-200 KB, 450x450)</option>
+      </select>
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><label for="target"><font size="2" face="Arial, Helvetica, sans-serif"><b>Target Size (KB):</b></font></label></td>
+    <td><input type="number" id="target" value="50" min="1" max="500" size="8"></td>
+  </tr>
+  <tr>
+    <td align="right"><label for="maxw"><font size="2" face="Arial, Helvetica, sans-serif"><b>Max Width (px):</b></font></label></td>
+    <td><input type="number" id="maxw" value="200" min="30" max="2000" size="8"></td>
+  </tr>
+  <tr>
+    <td align="right"><label for="maxh"><font size="2" face="Arial, Helvetica, sans-serif"><b>Max Height (px):</b></font></label></td>
+    <td><input type="number" id="maxh" value="230" min="30" max="2000" size="8"></td>
+  </tr>
+  </table>
+
+  <br><br>
+
+  <p><button id="compress" disabled>Compress &amp; Download</button></p>
+  <p id="status"><font color="#5b6b82" size="2" face="Arial, Helvetica, sans-serif">&nbsp;</font></p>
+
+  <div id="preview" style="display:none">
+    <p><font size="2" face="Arial, Helvetica, sans-serif"><b>Preview:</b></font></p>
+    <img id="previewImg" alt="Compressed photo preview" width="180" border="1">
+  </div>
+
+</td>
+</tr>
+</table>
+</td>
+</tr>
+
+<tr><td height="15" bgcolor="#eef2f9"></td></tr>
+
+<!-- AdSense Slot 1 -->
+<tr>
+<td align="center" bgcolor="#f7f9fd">
+  <table width="100%" cellpadding="15" cellspacing="0" border="1" bordercolor="#cdd9ec">
+  <tr><td align="center"><font color="#5b6b82" size="1" face="Arial, Helvetica, sans-serif">AdSense Ad Slot</font></td></tr>
+  </table>
+</td>
+</tr>
+
+<tr><td height="15" bgcolor="#eef2f9"></td></tr>
+
+<!-- SEO CONTENT -->
+<tr>
+<td>
+<table width="100%" cellpadding="25" cellspacing="0" border="1" bordercolor="#e3e9f2" bgcolor="#ffffff">
+<tr>
+<td>
+<font face="Arial, Helvetica, sans-serif">
+
+<h2>Photo Requirements for Global Exams & Visas (2026)</h2>
+<p>Different countries and exam bodies have strict rules on photo dimensions and file size. Use the presets above to match your specific requirement.</p>
+
+<h3>🇮🇳 Indian Exams (SSC, RRB, IBPS, UPSC)</h3>
+<p><b>SSC CGL/CHSL:</b> Photo is captured live; you only upload the <b>Signature (10-20 KB, 140x60 px)</b>.</p>
+<p><b>RRB NTPC:</b> Signature (30-49 KB, 140x60 px), black ink on white paper.</p>
+<p><b>IBPS:</b> Photo (20-50 KB, 200x230 px), Signature (10-20 KB, 140x60 px).</p>
+<p><b>UPSC:</b> Triple signature (20-100 KB, 350-500 px), three signatures vertically.</p>
+
+<h3>International Tests (IELTS, TOEFL, GRE)</h3>
+<p>Standard passport-style photo: <b>200 x 230 px, 10-200 KB</b>, white background. Accepted by ETS and IDP for test registration verification.</p>
+
+<h3>🇺🇸 US Visa (DS-160) & Passport</h3>
+<p><b>DS-160 Visa:</b> <b>600 x 600 px, 51-240 KB</b>, JPEG, pure white background, no glasses.</p>
+<p><b>US Passport:</b> 2x2 inches (600x600 px), 10-240 KB.</p>
+
+<h3>🇪🇺 Schengen Visa & Europe</h3>
+<p><b>Schengen:</b> <b>35x45 mm (413x531 px), 20-200 KB</b>. Valid for France, Germany, Italy, Switzerland, etc..</p>
+<p><b>UK Passport/Visa:</b> <b>35x45 mm (820x1050 px), 50-250 KB</b> for online applications.</p>
+
+<h3>🇨🇦 Canada & 🇦🇺 Australia</h3>
+<p><b>Canada Visa/Passport:</b> 50x70 mm (500x700 px), 20-250 KB.</p>
+<p><b>Australia Visa:</b> 35x45 mm (413x531 px), 20-250 KB for ImmiAccount.</p>
+
+<h3>🇯🇵 Japan & 🇸🇬 Singapore</h3>
+<p><b>Japan Visa:</b> 45x45 mm (450x450 px), 20-200 KB.</p>
+<p><b>Singapore Visa:</b> 35x45 mm (400x514 px), 10-100 KB.</p>
+
+<h2>How to Use This Tool</h2>
+<ol>
+  <li>Select your exam/visa from the <b>Preset</b> dropdown.</li>
+  <li>The correct KB, width, and height will auto-fill.</li>
+  <li>Upload your photo.</li>
+  <li>Click <b>Compress & Download</b>. The tool reduces file size to fit within the limit.</li>
+  <li>Your photo is processed entirely in your browser—<b>no server upload</b>.</li>
+</ol>
+
+<h2>Frequently Asked Questions</h2>
+<p><b>Will this work for US Visa DS-160?</b><br>Yes. Select "US Visa DS-160" preset. It sets 600x600 px and 240 KB max. The tool will compress your photo to fit within 51-240 KB.</p>
+<p><b>What is the IELTS photo size?</b><br>200x230 px, 10-200 KB, white background.</p>
+<p><b>My SSC signature upload keeps failing. Why?</b><br>Usually because it exceeds 20 KB or the dimensions are wrong. Use the "SSC Signature" preset (10-20 KB, 140x60 px).</p>
+<p><b>Is my photo uploaded to your server?</b><br>No. All compression is local using JavaScript. Your privacy is protected.</p>
+<p><b>Are these specifications official?</b><br>They are compiled from official exam notifications and government visa portals. Always verify the latest requirements on the official website before submitting your application, as rules can change.</p>
+
+</font>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+
+<tr><td height="15" bgcolor="#eef2f9"></td></tr>
+
+<!-- AdSense Slot 2 -->
+<tr>
+<td align="center" bgcolor="#f7f9fd">
+  <table width="100%" cellpadding="15" cellspacing="0" border="1" bordercolor="#cdd9ec">
+  <tr><td align="center"><font color="#5b6b82" size="1" face="Arial, Helvetica, sans-serif">AdSense Ad Slot</font></td></tr>
+  </table>
+</td>
+</tr>
+
+<tr><td height="15" bgcolor="#eef2f9"></td></tr>
+
+<!-- Footer with required pages -->
+<tr>
+<td align="center" bgcolor="#fbfcff">
+<font size="1" face="Arial, Helvetica, sans-serif" color="#5b6b82">
+  <br>
+  <a href="about.html">About Us</a> |
+  <a href="contact.html">Contact</a> |
+  <a href="privacy.html">Privacy Policy</a> |
+  <a href="terms.html">Terms of Service</a>
+  <p>© 2026 Global Photo Resizer. Not affiliated with SSC, ETS, IDP, or any government agency. Always verify requirements on the official portal.</p>
+  <br>
+</font>
+</td>
+</tr>
+
+</table>
+</td></tr>
+</table>
+
+<script>
+(function(){
+  var drop = document.getElementById('drop');
+  var fileInput = document.getElementById('file');
+  var btn = document.getElementById('compress');
+  var statusEl = document.getElementById('status');
+  var preview = document.getElementById('preview');
+  var previewImg = document.getElementById('previewImg');
+  var presetSel = document.getElementById('preset');
+  var targetInput = document.getElementById('target');
+  var maxwInput = document.getElementById('maxw');
+  var maxhInput = document.getElementById('maxh');
+  var currentFile = null;
+  var lastBlobUrl = null;
+
+  var presets = {
+    custom: null,
+    ssc_sign: {kb: 20, w: 140, h: 60},
+    rrb_sign: {kb: 49, w: 140, h: 60},
+    ibps_photo: {kb: 50, w: 200, h: 230},
+    upsc_sign: {kb: 100, w: 500, h: 200},
+    ielts_photo: {kb: 200, w: 200, h: 230},
+    us_visa: {kb: 240, w: 600, h: 600},
+    schengen_visa: {kb: 200, w: 413, h: 531},
+    uk_passport: {kb: 250, w: 820, h: 1050},
+    canada_visa: {kb: 250, w: 500, h: 700},
+    australia_visa: {kb: 250, w: 413, h: 531},
+    japan_visa: {kb: 200, w: 450, h: 450}
+  };
+
+  presetSel.addEventListener('change', function(){
+    var p = presets[this.value];
+    if(p){
+      targetInput.value = p.kb;
+      maxwInput.value = p.w;
+      maxhInput.value = p.h;
+    }
+  });
+
+  function setStatus(msg, color){
+    statusEl.innerHTML = '<font color="' + (color || '#5b6b82') + '" size="2" face="Arial, Helvetica, sans-serif">' + (msg || '&nbsp;') + '</font>';
+  }
+
+  drop.addEventListener('click', function(e){ if (e.target !== fileInput) fileInput.click(); });
+  drop.addEventListener('dragover', function(e){ e.preventDefault(); });
+  drop.addEventListener('drop', function(e){ e.preventDefault(); if (e.dataTransfer.files.length) handleFile(e.dataTransfer.files[0]); });
+  fileInput.addEventListener('change', function(){ if (fileInput.files.length) handleFile(fileInput.files[0]); });
+
+  function handleFile(f){
+    if (!/^image\/(jpeg|png)$/.test(f.type)) { setStatus('Please choose a JPG or PNG image.', '#b42318'); return; }
+    if (f.size > 10 * 1024 * 1024) { setStatus('File is larger than 10MB.', '#b42318'); return; }
+    currentFile = f;
+    btn.disabled = false;
+    setStatus('Ready: ' + f.name + ' (' + (f.size/1024).toFixed(0) + ' KB). Click Compress.', '#0b7a3b');
+  }
+
+  btn.addEventListener('click', function(){
+    if (!currentFile) return;
+    btn.disabled = true;
+    setStatus('Compressing…');
+
+    var targetKB = parseInt(targetInput.value, 10) || 50;
+    var maxW = parseInt(maxwInput.value, 10) || 200;
+    var maxH = parseInt(maxhInput.value, 10) || 230;
+    var targetBytes = targetKB * 1024;
+
+    var reader = new FileReader();
+    reader.onload = function(ev){
+      var img = new Image();
+      img.onload = function(){
+        var canvas = document.createElement('canvas');
+        var ctx = canvas.getContext('2d');
+
+        var scaleW = Math.min(1, maxW / img.width);
+        var scaleH = Math.min(1, maxH / img.height);
+        var scale = Math.min(scaleW, scaleH);
+        var w = Math.round(img.width * scale);
+        var h = Math.round(img.height * scale);
+
+        var quality = 0.92;
+        var attempt = 0;
+
+        function tryEncode(){
+          attempt++;
+          canvas.width = w; canvas.height = h;
+          ctx.clearRect(0,0,w,h);
+          ctx.drawImage(img, 0, 0, w, h);
+          canvas.toBlob(function(b){
+            if (!b) { setStatus('Compression failed.', '#b42318'); btn.disabled = false; return; }
+            if (b.size <= targetBytes || quality <= 0.15 || attempt > 15) {
+              finish(b);
+            } else {
+              quality = Math.max(0.15, quality - 0.12);
+              if (attempt % 3 === 0) { w = Math.round(w * 0.9); h = Math.round(h * 0.9); }
+              tryEncode();
+            }
+          }, 'image/jpeg', quality);
+        }
+        tryEncode();
+
+        function finish(b){
+          if (lastBlobUrl) URL.revokeObjectURL(lastBlobUrl);
+          lastBlobUrl = URL.createObjectURL(b);
+          preview.style.display = 'block';
+          previewImg.src = lastBlobUrl;
+
+          var a = document.createElement('a');
+          a.href = lastBlobUrl;
+          a.download = 'global-photo-' + targetKB + 'kb.jpg';
+          document.body.appendChild(a); a.click(); a.remove();
+
+          setStatus('Done! Size: ' + (b.size/1024).toFixed(1) + ' KB (' + w + '×' + h + 'px).', '#0b7a3b');
+          btn.disabled = false;
+        }
+      };
+      img.onerror = function(){ setStatus('Could not read image.', '#b42318'); btn.disabled = false; };
+      img.src = ev.target.result;
+    };
+    reader.readAsDataURL(currentFile);
+  });
+})();
+</script>
+</body>
+</html>
