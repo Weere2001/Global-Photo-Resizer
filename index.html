@@ -9,22 +9,36 @@
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://weere2001.github.io/Global-Photo-Resizer/">
 <style>
-  /* ජංගම දර්ශනය සඳහා අවම සකස් කිරීම් — අන්තර්ගතයට බලපෑමක් නැත */
-  body { margin: 0; padding: 0; }
+  /* ඉතා සරල, නිල විලාසය — වක්‍ර දාර නැත, ෆ්ලැට් */
+  body { margin: 0; padding: 8px; font-family: Arial, Helvetica, sans-serif; background: #f4f4f4; color: #222; }
   table { border-collapse: collapse; }
   img { max-width: 100%; height: auto; }
-  input, select, button { max-width: 100%; box-sizing: border-box; }
+  input, select, button { max-width: 100%; box-sizing: border-box; font-family: inherit; }
+  h1, h2, h3 { font-weight: bold; margin: 12px 0 6px; }
+  h1 { font-size: 20px; }
+  h2 { font-size: 17px; }
+  h3 { font-size: 15px; }
+  p, li, td, th { font-size: 14px; line-height: 1.4; }
+  input[type="text"], input[type="number"], select {
+    padding: 6px 8px; border: 1px solid #999; border-radius: 0; background: #fff;
+  }
+  button {
+    padding: 6px 14px; border: 1px solid #333; border-radius: 0;
+    background: #2563eb; color: #fff; cursor: pointer;
+  }
+  button:disabled { background: #999; border-color: #999; cursor: not-allowed; }
   @media (max-width: 600px) {
-    body { font-size: 14px; }
-    h1 { font-size: 22px !important; }
-    h2 { font-size: 18px !important; }
-    h3 { font-size: 16px !important; }
+    body { padding: 4px; }
+    h1 { font-size: 18px; }
+    h2 { font-size: 16px; }
+    h3 { font-size: 14px; }
+    p, li, td, th { font-size: 13px; }
     table[width="900"] { width: 100% !important; }
     table[width="500"] { width: 100% !important; }
-    td { padding: 8px !important; }
+    td { padding: 6px !important; }
     input[type="text"], input[type="number"], select, button { width: 100% !important; }
     #searchBox { width: 100% !important; }
-    #searchBtn { width: 100% !important; margin-top: 8px; }
+    #searchBtn { width: 100% !important; margin-top: 6px; }
   }
 </style>
 </head>
@@ -33,11 +47,11 @@
 <table width="100%" cellpadding="0" cellspacing="0" border="0">
 <tr><td align="center">
 
-<table width="900" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:100%;max-width:900px;">
+<table width="900" cellpadding="0" cellspacing="0" border="1" bordercolor="#ccc" bgcolor="#ffffff" style="width:100%;max-width:900px;">
 
 <!-- Header -->
 <tr>
-<td align="center" bgcolor="#2563eb" height="120">
+<td align="center" bgcolor="#2563eb" height="100">
   <font color="#ffffff" face="Arial, Helvetica, sans-serif">
     <h1>Global Exam & Visa Photo Resizer</h1>
     <p>Search 2026 exam schedules & photo rules. Compress to exact KB instantly.</p>
@@ -45,29 +59,29 @@
 </td>
 </tr>
 
-<tr><td height="12" bgcolor="#eef2f9"></td></tr>
+<tr><td height="8" bgcolor="#eef2f9"></td></tr>
 
 <!-- SEARCH BAR -->
 <tr>
 <td>
-<table width="100%" cellpadding="15" cellspacing="0" border="0" bgcolor="#f4f8ff">
+<table width="100%" cellpadding="12" cellspacing="0" border="0" bgcolor="#f4f8ff">
 <tr><td align="center">
   <font face="Arial, Helvetica, sans-serif" size="2" color="#5b6b82"><b>Search exam, visa, or document type:</b></font>
   <br><br>
-  <input type="text" id="searchBox" placeholder="e.g. SSC CGL, UPSC, IBPS, US Visa, Schengen..." size="50" style="padding:8px;font-size:14px;width:100%;max-width:400px;">
-  <button id="searchBtn" style="padding:8px 16px;font-size:14px;margin-top:8px;">Search</button>
-  <p id="searchStatus" style="margin-top:8px;"><font size="2" color="#5b6b82">&nbsp;</font></p>
+  <input type="text" id="searchBox" placeholder="e.g. SSC CGL, UPSC, IBPS, US Visa, Schengen..." size="50" style="padding:6px;font-size:14px;width:100%;max-width:400px;">
+  <button id="searchBtn" style="padding:6px 14px;font-size:14px;margin-top:6px;">Search</button>
+  <p id="searchStatus" style="margin-top:6px;"><font size="2" color="#5b6b82">&nbsp;</font></p>
 </td></tr>
 </table>
 </td>
 </tr>
 
-<tr><td height="12" bgcolor="#eef2f9"></td></tr>
+<tr><td height="8" bgcolor="#eef2f9"></td></tr>
 
 <!-- SEARCH RESULTS (hidden until search) -->
 <tr id="searchResultsRow" style="display:none;">
 <td>
-<table width="100%" cellpadding="20" cellspacing="0" border="1" bordercolor="#e3e9f2" bgcolor="#ffffff">
+<table width="100%" cellpadding="12" cellspacing="0" border="1" bordercolor="#ccc" bgcolor="#ffffff">
 <tr><td>
   <h2>Search Results</h2>
   <div id="searchResults"></div>
@@ -76,12 +90,12 @@
 </td>
 </tr>
 
-<tr id="searchSpacer" style="display:none;"><td height="12" bgcolor="#eef2f9"></td></tr>
+<tr id="searchSpacer" style="display:none;"><td height="8" bgcolor="#eef2f9"></td></tr>
 
 <!-- TOOL SECTION -->
 <tr>
 <td>
-<table width="100%" cellpadding="25" cellspacing="0" border="1" bordercolor="#e3e9f2" bgcolor="#ffffff">
+<table width="100%" cellpadding="12" cellspacing="0" border="1" bordercolor="#ccc" bgcolor="#ffffff">
 <tr>
 <td align="center">
 
@@ -92,7 +106,7 @@
 
   <table width="100%" cellpadding="0" cellspacing="0" border="0">
   <tr><td align="center">
-    <table cellpadding="20" cellspacing="0" border="2" bordercolor="#b9cdf0" bgcolor="#f8fbff" width="500" style="width:100%;max-width:500px;">
+    <table cellpadding="12" cellspacing="0" border="1" bordercolor="#b9cdf0" bgcolor="#f8fbff" width="500" style="width:100%;max-width:500px;">
     <tr><td align="center">
       <font color="#6b7a93" size="2" face="Arial, Helvetica, sans-serif">
         <input type="file" id="file" accept="image/jpeg,image/png" size="45" style="width:100%;">
@@ -106,7 +120,7 @@
 
   <br>
 
-  <table cellpadding="8" cellspacing="0" border="0" bgcolor="#ffffff" style="width:100%;">
+  <table cellpadding="6" cellspacing="0" border="0" bgcolor="#ffffff" style="width:100%;">
   <tr>
     <td align="right" style="width:40%;"><label for="preset"><font size="2" face="Arial, Helvetica, sans-serif"><b>Exam / Visa Preset:</b></font></label></td>
     <td style="width:60%;">
@@ -146,7 +160,7 @@
   </tr>
   </table>
 
-  <br><br>
+  <br>
 
   <p><button id="compress" disabled style="width:100%;max-width:400px;">Compress &amp; Download</button></p>
   <p id="status"><font color="#5b6b82" size="2" face="Arial, Helvetica, sans-serif">&nbsp;</font></p>
@@ -162,12 +176,12 @@
 </td>
 </tr>
 
-<tr><td height="15" bgcolor="#eef2f9"></td></tr>
+<tr><td height="8" bgcolor="#eef2f9"></td></tr>
 
 <!-- MONTHLY CALENDAR -->
 <tr>
 <td>
-<table width="100%" cellpadding="25" cellspacing="0" border="1" bordercolor="#e3e9f2" bgcolor="#ffffff">
+<table width="100%" cellpadding="12" cellspacing="0" border="1" bordercolor="#ccc" bgcolor="#ffffff">
 <tr>
 <td>
 <font face="Arial, Helvetica, sans-serif">
@@ -210,12 +224,12 @@
 </td>
 </tr>
 
-<tr><td height="15" bgcolor="#eef2f9"></td></tr>
+<tr><td height="8" bgcolor="#eef2f9"></td></tr>
 
 <!-- SEO CONTENT / REQUIREMENTS TABLE -->
 <tr>
 <td>
-<table width="100%" cellpadding="25" cellspacing="0" border="1" bordercolor="#e3e9f2" bgcolor="#ffffff">
+<table width="100%" cellpadding="12" cellspacing="0" border="1" bordercolor="#ccc" bgcolor="#ffffff">
 <tr>
 <td>
 <font face="Arial, Helvetica, sans-serif">
@@ -263,7 +277,7 @@
 </td>
 </tr>
 
-<tr><td height="15" bgcolor="#eef2f9"></td></tr>
+<tr><td height="8" bgcolor="#eef2f9"></td></tr>
 
 <!-- Footer -->
 <tr>
@@ -288,7 +302,6 @@
 (function(){
   // ==================== SEARCH DATA ====================
   var searchData = [
-    // Indian Exams
     {name:"SSC CGL", type:"Exam", doc:"Signature", kb:"10-20 KB", dim:"~6.0 cm × 2.0 cm", note:"Live photo capture mandatory. Signature must be legible, not miniature.", source:"SSC 2026"},
     {name:"SSC CHSL", type:"Exam", doc:"Signature", kb:"10-20 KB", dim:"~6.0 cm × 2.0 cm", note:"Live photo capture. Blurred signatures rejected.", source:"SSC 2026"},
     {name:"SSC MTS", type:"Exam", doc:"Signature", kb:"10-20 KB", dim:"~6.0 cm × 2.0 cm", note:"Live photo capture required.", source:"SSC 2026"},
@@ -302,7 +315,6 @@
     {name:"RRB NTPC", type:"Exam", doc:"Signature", kb:"30-49 KB", dim:"Min 140×60 px", note:"Black ink, running handwriting, white paper.", source:"RRB 2026"},
     {name:"CTET", type:"Exam", doc:"Photo", kb:"10-100 KB", dim:"3.5×4.5 cm", note:"JPEG/JPG.", source:"CBSE 2026"},
     {name:"CTET", type:"Exam", doc:"Signature", kb:"3-30 KB", dim:"3.5×1.5 cm", note:"JPEG/JPG.", source:"CBSE 2026"},
-    // Visas
     {name:"US Visa (DS-160)", type:"Visa", doc:"Photo", kb:"≤ 240 KB", dim:"600×600 to 1200×1200 px", note:"Square JPEG, white background, no glasses, head 50-69%.", source:"US State Dept"},
     {name:"Schengen Visa", type:"Visa", doc:"Photo", kb:"20-200 KB", dim:"35×45 mm (413×531 px)", note:"Plain white background.", source:"Schengen 2026"},
     {name:"UK Visa/Passport", type:"Visa", doc:"Photo", kb:"50 KB – 6 MB", dim:"Min 600×750 px", note:"Digital upload, colour, unaltered.", source:"GOV.UK"},
@@ -311,11 +323,9 @@
     {name:"Japan Visa", type:"Visa", doc:"Photo", kb:"20-200 KB", dim:"45×45 mm (450×450 px)", note:"Taken within 6 months.", source:"MOFA Japan"},
     {name:"Singapore Visa", type:"Visa", doc:"Photo", kb:"≤ 60 KB", dim:"400×514 px", note:"White background, within 3 months.", source:"ICA Singapore"},
     {name:"China Visa", type:"Visa", doc:"Photo", kb:"40-120 KB", dim:"354×472 to 420×560 px", note:"White background, within 6 months.", source:"Chinese Embassy"},
-    // Tests
     {name:"IELTS / TOEFL / GRE", type:"Test", doc:"Photo", kb:"10-200 KB", dim:"200×230 px", note:"Passport-style, white background.", source:"ETS/IDP"}
   ];
 
-  // ==================== SEARCH FUNCTIONALITY ====================
   var searchBox = document.getElementById('searchBox');
   var searchBtn = document.getElementById('searchBtn');
   var searchStatus = document.getElementById('searchStatus');
@@ -331,21 +341,18 @@
       searchSpacer.style.display = 'none';
       return;
     }
-
     var matches = searchData.filter(function(item){
       return item.name.toLowerCase().indexOf(query) !== -1 ||
              item.type.toLowerCase().indexOf(query) !== -1 ||
              item.doc.toLowerCase().indexOf(query) !== -1;
     });
-
     if (matches.length === 0) {
       searchStatus.innerHTML = '<font size="2" color="#b42318">No results for "' + query + '". Try "SSC", "UPSC", "US Visa", etc.</font>';
       searchResultsRow.style.display = 'none';
       searchSpacer.style.display = 'none';
       return;
     }
-
-    var html = '<table width="100%" cellpadding="10" cellspacing="0" border="1" bordercolor="#e3e9f2">';
+    var html = '<table width="100%" cellpadding="8" cellspacing="0" border="1" bordercolor="#ccc">';
     html += '<tr bgcolor="#f4f8ff"><th align="left">Exam/Visa</th><th align="left">Document</th><th align="left">Size</th><th align="left">Dimensions</th><th align="left">Notes</th></tr>';
     for (var i=0; i<matches.length; i++){
       var m = matches[i];
@@ -367,7 +374,6 @@
   searchBtn.addEventListener('click', doSearch);
   searchBox.addEventListener('keydown', function(e){ if (e.key === 'Enter') doSearch(); });
 
-  // ==================== COMPRESSION TOOL ====================
   var fileInput = document.getElementById('file');
   var btn = document.getElementById('compress');
   var statusEl = document.getElementById('status');
